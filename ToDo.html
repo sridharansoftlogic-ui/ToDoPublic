@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <input type="text" placeholder="Enter the Task" onchange="getTask(event)">
+        <input type="button" value="Add" onclick="addTask()">
+        <ul id="taskList"></ul>
+    </div>
+    <script>
+        let task;
+
+        function getTask(e) {
+            task = e.target.value;    
+        }
+
+        function addTask(e) {
+            document.getElementById("taskList").innerHTML = "<li>" + task + "</li>";
+        }
+    </script>
+</body>
+</html>
